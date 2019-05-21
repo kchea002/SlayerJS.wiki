@@ -1,4 +1,4 @@
-Welcome to the SlayerJS wiki!
+# SlayerJS
 
 [Live Demo](https://kchea002.github.io/SlayerJS/)
 
